@@ -1,0 +1,38 @@
+package demo:image-processor@0.1.0;
+
+/// Image processing interface for WASM Component Model
+/// This interface defines the contract for image manipulation operations
+/// that can be called from JavaScript via WebMCP.
+interface processor {
+    /// Represents an image with its raw pixel data and metadata
+    record image {
+        /// Raw pixel data in the specified format
+        data: list<u8>,
+        /// Image width in pixels
+        width: u32,
+        /// Image height in pixels
+        height: u32,
+        /// Image format: "png" or "jpeg"
+        format: string,
+    }
+
+    /// Options for processing an image
+    record process-options {
+        /// Operation to perform: "grayscale" | "blur" | "sharpen" | "resize"
+        operation: string,
+        /// Parameters for the operation:
+        /// - blur: [sigma] (default: 2.0)
+        /// - resize: [width, height]
+        /// - grayscale/sharpen: no params needed
+        params: list<f32>,
+    }
+
+    /// Process an image with the specified options
+    /// Returns a new image with the transformation applied
+    process: func(img: image, options: process-options) -> image;
+}
+
+/// The world that exports our image processor
+world image-processor {
+    export processor;
+}

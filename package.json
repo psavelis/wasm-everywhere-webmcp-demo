@@ -1,0 +1,57 @@
+{
+  "name": "wasm-everywhere-webmcp-demo",
+  "version": "0.1.0",
+  "description": "The canonical demonstration repository showing WASM Components + WebMCP turning any web app into a first-class MCP tool server for AI agents.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:wasm && tsc -b && vite build",
+    "build:wasm": "bash scripts/build-wasm.sh",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@radix-ui/react-slot": "^1.1.1",
+    "ajv": "^8.17.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.5",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@bytecodealliance/jco": "^1.8.1",
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "eslint": "^9.17.0",
+    "@eslint/js": "^9.17.0",
+    "typescript-eslint": "^8.18.2",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "globals": "^15.14.0"
+  },
+  "keywords": [
+    "wasm",
+    "webassembly",
+    "component-model",
+    "webmcp",
+    "mcp",
+    "ai-agents",
+    "rust",
+    "react",
+    "image-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/psavelis/wasm-everywhere-webmcp-demo.git"
+  }
+}
