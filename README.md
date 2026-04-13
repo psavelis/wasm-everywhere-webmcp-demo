@@ -10,7 +10,7 @@
 [![Rust](https://img.shields.io/badge/Rust-2021-orange.svg)](https://www.rust-lang.org/)
 [![React](https://img.shields.io/badge/React-19-61dafb.svg)](https://react.dev/)
 
-[Try the Live Demo](#) · [Documentation](docs/architecture.md) · [Report Bug](https://github.com/psavelis/wasm-everywhere-webmcp-demo/issues)
+[Documentation](docs/architecture.md) · [Report Bug](https://github.com/psavelis/wasm-everywhere-webmcp-demo/issues)
 
 </div>
 
@@ -32,10 +32,6 @@ This repository is the canonical demonstration of that future. Using the **WebAs
 ---
 
 ## What This Demo Does
-
-<div align="center">
-<img src="docs/demo-screenshot.png" alt="Demo Screenshot" width="800"/>
-</div>
 
 Upload an image, then talk to the AI agent in natural language:
 
